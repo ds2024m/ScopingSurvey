@@ -1,0 +1,8 @@
+Scopus: ( TITLE-ABS-KEY ( multimodal  AND large  AND language  AND models )  OR  TITLE-ABS-KEY ( mllm ) )  AND  TITLE-ABS-KEY ( agent )  AND  ( TITLE-ABS-KEY ( sentiment  AND analysis )  OR  TITLE-ABS-KEY ( opinion  AND mining )  OR  TITLE-ABS-KEY ( affective  AND computing )  OR  TITLE-ABS-KEY ( sentiment  AND classification )  OR  TITLE-ABS-KEY ( emotion  AND recognition ) )  AND  ( LIMIT-TO ( SUBJAREA ,  "COMP" ) )  AND  ( LIMIT-TO ( LANGUAGE ,  "English" ) )  AND  ( LIMIT-TO ( DOCTYPE ,  "cp" )  OR  LIMIT-TO ( DOCTYPE ,  "ar" )  OR  LIMIT-TO ( DOCTYPE ,  "re" )  OR  LIMIT-TO ( DOCTYPE ,  "bk" )  OR  LIMIT-TO ( DOCTYPE ,  "ch" ) ) 
+
+Science Direct: (( multimodal large LANGUAGE models ) OR (MLLM)) AND ( agent ) AND ( ( sentiment analysis ) OR  ( opinion mining ) OR  ( affective computing ) OR ( sentiment classification ) OR  ( emotion recognition ) )
+
+IEEE: ("Abstract":multimodal large LANGUAGE models OR "Abstract":MLLM) AND "Abstract":agent AND ("Abstract":sentiment analysis  OR "Abstract":opinion mining OR "Abstract":affective computing   OR "Abstract":sentiment classification  OR "Abstract":emotion recognition) 
+
+ACM:  [[Abstract: 'multimodal large language models'] OR [Abstract: 'mllm']] AND [Abstract: 'agent'] AND [[Abstract: 'sentiment analysis'] OR [Abstract: 'opinion mining'] OR [Abstract: 'affective computing'] OR [Abstract: 'sentiment classification'] OR [Abstract: 'emotion recognition']]
+
