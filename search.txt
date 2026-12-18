@@ -6,3 +6,8 @@ IEEE: ("Abstract":multimodal large LANGUAGE models OR "Abstract":MLLM) AND "Abst
 
 ACM:  [[Abstract: 'multimodal large language models'] OR [Abstract: 'mllm']] AND [Abstract: 'agent'] AND [[Abstract: 'sentiment analysis'] OR [Abstract: 'opinion mining'] OR [Abstract: 'affective computing'] OR [Abstract: 'sentiment classification'] OR [Abstract: 'emotion recognition']]
 
+Alongside the search strings, we applied the following filters: 
+Scopus: results for title, abstract, and keywords; computer science area; language: English; Document Type: Conference paper, Article, Review, Book, Book chapter; 
+ScienceDirect: results for title, abstract, and keywords; 
+ACM: results for abstract;
+IEEE: results for all metadata. 
